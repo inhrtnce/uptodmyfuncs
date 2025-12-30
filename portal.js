@@ -13,16 +13,16 @@ function verifyBneficiaryDetails(){
 
   
   //BENEFICIARY FIRSTNAME
-  if (beneficiaryFirstName        ===    'keira'&& 
-      beneficiaryLastName         ===    'croft'&&
-      beneficiaryTestator         ===    'tyrion edward lannister'&&
-      beneficiaryTestatorAdress   ===    'illinois, united states'&&
-      beneficiaryLawyer           ===    'robert george'&&
-      beneficiaryInheritanceAmount===    '2000000'){
+  if (beneficiaryFirstName        ===    'amanda'&& 
+      beneficiaryLastName         ===    'brandon'&&
+      beneficiaryTestator         ===    'cole brandon'&&
+      beneficiaryTestatorAdress   ===    'missouri, united states'&&
+      beneficiaryLawyer           ===    'attorney stuart bagley'&&
+      beneficiaryInheritanceAmount===    '5000000'){
 
   //email and password
-  const BENEFICIARY_EMAIL         = 'keiracroft@gmail.com';
-  const BENEFICIARY_PASSWORD      = '@keiracroft#';
+  const BENEFICIARY_EMAIL         = 'Davidandamanda42@gmail.com';
+  const BENEFICIARY_PASSWORD      = '@Davidamanda#';
 
   document.getElementById('beneficiaryloginemailhiddenelement').innerText = BENEFICIARY_EMAIL;
   document.getElementById('beneficiarypasswordhiddenelement').innerText = BENEFICIARY_PASSWORD;
@@ -420,4 +420,5 @@ if (inputEmail === storedEmail && inputPassword === storedPassword) {
   }//
 }
 }
+
 //window.localStorage.clear();
